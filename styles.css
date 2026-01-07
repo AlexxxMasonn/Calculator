@@ -68,3 +68,8 @@ footer {
     font-size: 14px;
     color: #ffffff;
 }
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+}
